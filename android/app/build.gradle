@@ -1,7 +1,7 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.ellectra2026.automation"
+    namespace = "com.ellectra.automation"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId "com.ellectra2026.automation"
