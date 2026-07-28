@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "351634585028",
+    "firebase_url": "https://ellectraautomation-default-rtdb.firebaseio.com",
+    "project_id": "ellectraautomation",
+    "storage_bucket": "ellectraautomation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351634585028:android:3a1dbb6b1e82a664df2091",
+        "android_client_info": {
+          "package_name": "com.ellectra2026.automation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "351634585028-n6e29fiquj44ndvapq67t9l8gkd1ejf1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANV9IM8s-FQyL5k-fCKhqGx1hhjiVkFrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "351634585028-n6e29fiquj44ndvapq67t9l8gkd1ejf1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
