@@ -44,5 +44,4 @@ dependencies {
 
 apply from: 'capacitor.build.gradle'
 
-// google-services.json is present but lets build without it first to isolate the issue
-// apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.gms.google-services'
