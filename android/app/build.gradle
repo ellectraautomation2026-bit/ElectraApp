@@ -44,4 +44,6 @@ dependencies {
 
 apply from: 'capacitor.build.gradle'
 
+// google-services plugin temporarily disabled - APK builds without it
+// Google Sign-In works on web but not on this APK. Fix coming next.
 apply plugin: 'com.google.gms.google-services'
